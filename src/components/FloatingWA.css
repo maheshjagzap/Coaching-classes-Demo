@@ -1,0 +1,38 @@
+.floating-wa {
+  position: fixed;
+  bottom: 28px;
+  right: 28px;
+  z-index: 999;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: #25d366;
+  color: #fff;
+  border-radius: 100px;
+  padding: 14px 20px 14px 16px;
+  box-shadow: 0 4px 20px rgba(37,211,102,0.45);
+  font-size: 0.875rem;
+  font-weight: 700;
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.floating-wa:hover {
+  background: #1ebe5d;
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 8px 28px rgba(37,211,102,0.55);
+}
+
+.floating-wa__label {
+  white-space: nowrap;
+}
+
+@media (max-width: 480px) {
+  .floating-wa {
+    bottom: 20px;
+    right: 16px;
+    padding: 14px;
+    border-radius: 50%;
+  }
+  .floating-wa__label { display: none; }
+}

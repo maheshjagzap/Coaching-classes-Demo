@@ -1,0 +1,150 @@
+.courses__tabs {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 48px;
+}
+
+.courses__tab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 22px;
+  border-radius: 100px;
+  font-size: 0.875rem;
+  font-weight: 600;
+  background: #fff;
+  border: 2px solid var(--border);
+  color: var(--text-muted);
+  cursor: pointer;
+  transition: var(--transition);
+}
+
+.courses__tab:hover {
+  border-color: var(--primary);
+  color: var(--primary);
+  background: var(--primary-light);
+}
+
+.courses__tab--active {
+  background: var(--tab-color, var(--primary));
+  border-color: var(--tab-color, var(--primary));
+  color: #fff !important;
+  box-shadow: 0 4px 14px rgba(0,0,0,0.15);
+}
+
+.courses__grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+  margin-bottom: 48px;
+}
+
+.courses__card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.courses__card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px 20px 16px;
+  background: color-mix(in srgb, var(--card-color, var(--primary)) 8%, white);
+  border-bottom: 1px solid var(--border);
+}
+
+.courses__card-icon {
+  font-size: 2rem;
+  line-height: 1;
+}
+
+.courses__card-level {
+  font-size: 0.7rem;
+  font-weight: 700;
+  padding: 4px 10px;
+  border-radius: 100px;
+  letter-spacing: 0.02em;
+}
+
+.courses__card-body {
+  padding: 20px;
+  flex: 1;
+}
+
+.courses__card-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--text-dark);
+  margin-bottom: 8px;
+}
+
+.courses__card-desc {
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+  margin-bottom: 16px;
+}
+
+.courses__card-meta {
+  display: flex;
+  gap: 12px;
+}
+
+.courses__card-duration {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--text-body);
+  background: var(--bg-soft);
+  padding: 4px 10px;
+  border-radius: 6px;
+  border: 1px solid var(--border);
+}
+
+.courses__card-footer {
+  display: flex;
+  gap: 10px;
+  padding: 16px 20px;
+  border-top: 1px solid var(--border);
+  background: var(--bg-soft);
+}
+
+.courses__card-btn {
+  flex: 1;
+  justify-content: center;
+  font-size: 0.8rem;
+  padding: 9px 12px;
+}
+
+.courses__cta {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  padding: 28px 40px;
+  box-shadow: var(--shadow-sm);
+}
+
+.courses__cta p {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--text-body);
+}
+
+@media (max-width: 1024px) {
+  .courses__grid { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
+  .courses__grid { grid-template-columns: 1fr; }
+  .courses__cta { flex-direction: column; text-align: center; }
+  .courses__cta .btn { width: 100%; justify-content: center; }
+}
